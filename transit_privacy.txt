@@ -1,61 +1,137 @@
+PRIVACY POLICY
+==============
 
-Privacy Policy (https://www.anasolute.com/privacy.html)
+Last updated: 25 December 2026
 
-The purpose of this page is to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our application or services.
+This policy covers the public transport apps published as TransitApps on Google Play and SwashApps on Amazon, such as City Transit, Berlin Transit and London Transit, and the website www.oproute.com. “We” means the developer of these apps.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at this application unless otherwise defined in this Privacy Policy.
+- There is no account. We don't ask for your name, email address or phone number.
+- With your permission, the apps use your precise location while they are open, to show stops near you and plan routes.
+- The apps are free and show ads. Ad partners receive some data about your device.
 
-We care about your privacy and data security. We keep this app free by showing ads.
+Location
+--------
 
-Information Collection and Use
+With your permission, the app uses your precise location while it is open to show nearby stops and departures, your position on the map and walking times, and to plan routes from where you are.
 
-This application does not request or collect any personal information from the user.
+To do this, your location is sent to our servers and to the providers of map, address and route data. We use it to answer that request.
 
-The app does use third party services that may collect information used to identify you to serve your personalised adverts.
+The app does not use your location in the background. You can refuse or withdraw this permission in your device settings and choose a place yourself instead.
 
-Links to privacy policy of third party service providers may be used by the app:
+Searches and saved places
+-------------------------
 
-Google Play Services (https://www.google.com/policies/privacy/)
-AppLovin privacy policy (https://www.applovin.com/privacy/)
-Amazon Ads privacy policy (https://advertising.amazon.com/resources/ad-policy/en/gdpr)
-Facebook GDPR policy (https://www.facebook.com/business/gdpr)
-Amplitude privacy policy (https://amplitude.com/amplitude-security-and-privacy/privacy)
+When you search for a place, departures or a route online, the app sends the search, or the start and destination, to our servers and to the providers of address and route data. With a downloaded timetable, many of these searches work on your phone without being sent.
 
+Saved stops, your Home and Work addresses and recent trips are stored on your phone. If you use your device's own backup, they can be part of that backup.
 
-Log/Crash Data 
-We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device model, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics. The crash logs are stored by Google playstore services. We have access to the crash logs. This information is used for identifying the issues and fixing them.
+Ads
+---
 
-Links to Other Sites
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+We keep the apps free by showing ads. They come from:
 
-Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+- AppLovin (privacy policy: https://legal.applovin.com/privacy/)
+- Meta Audience Network (privacy policy: https://www.facebook.com/privacy/policy/)
+- Google AdMob (privacy policy: https://policies.google.com/privacy)
+- InMobi (privacy policy: https://www.inmobi.com/privacy-policy)
+- Amazon Publisher Services (privacy policy: https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ)
+- Our own ads, mostly for our other apps
 
-Contact Us
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us. Contact information is available in the app or in the PlayStore details page.
+The ad companies can collect your device's advertising ID, your IP address and the rough area it points to, details about your device and app, and how you respond to ads. They use this to choose ads, to limit repeats, to measure results and to prevent fraud.
 
-Disclaimer for Public transport apps
-We are not associated with any government entity. The information provided within the app is sourced from the aggregation services and is intended for general informational purposes only. They are subject to change without prior notice. The apps provide links to information pages of public transport companies. We do not take responsibility for the accuracy or completeness of the information on these sites.
+If you allowed location access, InMobi and Amazon may use your location for ads. You can withdraw the location permission in your device settings.
 
-Terms & Conditions
-By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy, or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages, or make derivative versions. The app itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to the developer.
+For our own ads, the app downloads a list and chooses from it on your device. Your language, country and time zone are used only there. The app sends us totals, such as how often an ad was shown or tapped, with the kind of device and store. They contain no advertising ID, no location and nothing that identifies you.
 
-We are committed to ensuring that the app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services, at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you’re paying for.
+If the app asks for your consent or your ad choices, you can change them at any time in the app's settings.
 
-This Transit app stores and processes personal data that you have provided to us, in order to provide our Service. It’s your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone’s security features and it could mean that this Transit app won’t work properly or at all.
+Versions 4.31 and older
+-----------------------
 
-You should be aware that there are certain things that we will not take responsibility for. Certain functions of the app will require the app to have an active internet connection. The connection can be Wi-Fi, or provided by your mobile network provider, but we cannot take responsibility for the app not working at full functionality if you don’t have access to Wi-Fi, and you don’t have any of your data allowance left.
+Some older versions also used Amplitude (https://amplitude.com/privacy) for usage statistics. Update the app to stop this.
 
-If you’re using the app outside of an area with Wi-Fi, you should remember that your terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the app, or other third party charges. In using the app, you’re accepting responsibility for any such charges, including roaming data charges if you use the app outside of your home territory (i.e. region or country) without turning off data roaming. If you are not the bill payer for the device on which you’re using the app, please be aware that we assume that you have received permission from the bill payer for using the app.
+Other services in the apps
+--------------------------
 
-Along the same lines, we cannot always take responsibility for the way you use the app i.e. You need to make sure that your device stays charged – if it runs out of battery and you can’t turn it on to avail the Service, we cannot accept responsibility.
+- Google Maps draws the maps and receives the area you look at.
+- Firebase Cloud Messaging by Google delivers notifications, if you allow them. Your phone joins groups for its language and country, so that we can send a message to the right people. Google uses an installation ID for this.
+- Google Play and Amazon handle purchases. We don't receive your payment details.
+- Crash reports from Google Play and Amazon tell us the device model, system and app version, and where the app failed. We use them to fix errors.
 
-With respect to our responsibility for your use of the app, when you’re using the app, it’s important to bear in mind that although we endeavour to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. We accept no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
+We don't share your data with anyone else, unless the law obliges us to.
 
-At some point, we may wish to update the app. The app is currently available on Android – the requirements for system(and for any additional systems we decide to extend the availability of the app to) may change, and you’ll need to download the updates if you want to keep using the app. We do not promise that it will always update the app so that it is relevant to you and/or works with the Android version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app, and (if needed) delete it from your device.
+How long we keep data
+---------------------
 
-Changes to This Terms and Conditions
-We may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Terms and Conditions on this page. These changes are effective immediately after they are posted on this page.
+Our servers answer a request and don't build a profile of you. They write technical logs, which help us find errors and can include details of a request. Most of these logs are deleted automatically within 30 days. The apps send their requests to our servers over encrypted connections.
 
-Contact Us
-If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us.
+Data on your phone stays until you delete it in the app, clear the app's storage or uninstall the app. The partners named above keep data as described in their own policies.
+
+Your choices and rights
+-----------------------
+
+- Change the location and notification permissions at any time in your device settings.
+- Change your ad choices in the app's settings where they are offered, or reset or delete the advertising ID in your device settings.
+- Depending on where you live, you can ask to see, correct or delete personal data, object to its use, or complain to your data protection authority. Write to us and we will help. As there are no accounts, we usually can't tell which request came from you.
+
+Children
+--------
+
+The apps are for a general audience and are not directed at children under 13. We don't knowingly collect personal data from children. If you think a child has given us data, please write to us.
+
+The website www.oproute.com
+---------------------------
+
+The website sets no cookies and has no ads or usage statistics. It is hosted by Amazon Web Services, which processes your IP address to deliver the pages. Links lead to other websites with their own policies.
+
+Changes and contact
+-------------------
+
+If this policy changes, the new version appears on this page with a new date.
+
+Questions or requests about your data: swashapps@gmail.com
+
+Terms and Conditions
+--------------------
+
+By downloading or using an app, you agree to these terms. Please read them before you use it.
+
+Using the app
+-------------
+
+You may not copy or modify the app, any part of it or our trademarks. You may not try to extract its source code, translate it into other languages or make derivative versions. The app and all trademarks, copyrights, database rights and other intellectual property rights in it remain ours.
+
+We may change the app or charge for its services at any time and for any reason. We will never charge you without making clear what you are paying for.
+
+Your device and connection
+--------------------------
+
+Keep your phone and your access to the app secure. We advise against rooting your phone: it can expose it to malware and stop the app from working properly.
+
+Some functions need an internet connection. We are not responsible if the app does not work fully because you have no Wi-Fi or no data allowance left. Your mobile operator may charge you for data, including roaming abroad. If you do not pay the bill for the device yourself, we assume that you have permission from the person who does.
+
+Please also keep your device charged. We are not responsible if you cannot use the app because the battery is empty.
+
+Accuracy
+--------
+
+We try to keep the app correct and up to date, but we rely on others for its information. We accept no liability for any loss, direct or indirect, that you experience from relying wholly on the app.
+
+Updates and ending the service
+------------------------------
+
+The requirements of the app may change, and you need to install updates to keep using it. We do not promise that the app will always be updated to suit your device. We may stop providing the app and may end your use of it at any time without notice. Your rights under these terms then end, and you must stop using the app and, if needed, delete it.
+
+Changes to these terms
+----------------------
+
+We may update these terms from time to time. Changes take effect when they are posted on this page.
+
+Public transport disclaimer
+---------------------------
+
+We are not affiliated with, or endorsed by, any government entity or transport operator. Timetables and other information come from public and aggregated sources, are for general information only and can change without notice.
+
+The apps link to the websites of public transport companies. We are not responsible for the accuracy or completeness of what you find there.
+
+This text is also on https://www.oproute.com/privacy.html
